@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>World Kindness Network</title>
+  <meta name="description" content="World Kindness Network is a global platform connecting people, organizations, and projects of kindness with measurable impact." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', sans-serif;
+      background: #f9fafb;
+      color: #111827;
+      line-height: 1.6;
+    }
+    a { text-decoration: none; }
+    header {
+      background: linear-gradient(135deg, #16a34a, #22c55e);
+      color: white;
+      padding: 5rem 2rem;
+      text-align: center;
+    }
+    header h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      margin-bottom: 1rem;
+    }
+    header p {
+      font-size: 1.3rem;
+      max-width: 760px;
+      margin: 0 auto 2.5rem;
+    }
+    .cta {
+      display: inline-block;
+      background: white;
+      color: #16a34a;
+      padding: 0.9rem 1.8rem;
+      border-radius: 999px;
+      font-weight: 700;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .cta:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 25px rgba(0,0,0,0.18);
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background: white;
+      padding: 1rem 2rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+      z-index: 50;
+    }
+    nav span {
+      font-weight: 800;
+      color: #16a34a;
+    }
+    nav a {
+      margin-left: 1.5rem;
+      color: #374151;
+      font-weight: 600;
+    }
+    section {
+      padding: 5rem 2rem;
+      max-width: 1100px;
+      margin: auto;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 2rem;
+    }
+    .card {
+      background: white;
+      border-radius: 1.2rem;
+      padding: 2.2rem;
+      box-shadow: 0 12px 30px rgba(0,0,0,0.06);
+    }
+    .card h3 {
+      margin-bottom: 0.8rem;
+      color: #16a34a;
+    }
+    .map {
+      background: #e5e7eb;
+      border-radius: 1.2rem;
+      height: 360px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      color: #374151;
+    }
+    form {
+      display: grid;
+      gap: 1rem;
+      margin-top: 1.5rem;
+    }
+    input, select, textarea {
+      padding: 0.8rem 1rem;
+      border-radius: 0.6rem;
+      border: 1px solid #d1d5db;
+      font-family: 'Inter', sans-serif;
+    }
+    button {
+      background: #16a34a;
+      color: white;
+      border: none;
+      padding: 0.9rem;
+      border-radius: 999px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    footer {
+      background: #111827;
+      color: #d1d5db;
+      padding: 3rem 2rem;
+      text-align: center;
+      font-size: 0.9rem;
+    }
+    footer span { color: #22c55e; }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div style="display:flex;align-items:center;gap:1rem;">
+    <!-- LOGO PLACEHOLDER -->
+    <div style="width:48px;height:48px;border:2px dashed #16a34a;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:0.7rem;color:#16a34a;">LOGO</div>
+    <span>World Kindness Network</span>
+  </div>
+  <div>
+    <a href="#about">About</a>
+    <a href="#impact">Impact</a>
+    <a href="#map">Map</a>
+    <a href="#join">Join</a>
+    <select style="margin-left:1rem;padding:0.3rem;border-radius:6px;">
+      <option>EN</option>
+      <option>ES</option>
+    </select>
+  </div>
+</nav>
+
+<header>
+  <h1>World Kindness Network</h1>
+  <p>The global platform connecting people, organizations, and projects dedicated to kindness, peace, and measurable impact.</p>
+  <a href="#join" class="cta">Join the Global Movement</a>
+</header>
+
+<section id="about">
+  <h2 style="text-align:center; margin-bottom:2rem;">Our Mission</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🌍 Global Community</h3>
+      <p>A worldwide network of citizens, ambassadors, and organizations working together for good.</p>
+    </div>
+    <div class="card">
+      <h3>📊 Measurable Impact</h3>
+      <p>Kindness is powerful when it is visible, measurable, and transparent.</p>
+    </div>
+    <div class="card">
+      <h3>🤝 Trust & Transparency</h3>
+      <p>Verified profiles, clear roles, and public impact reports.</p>
+    </div>
+  </div>
+</section>
+
+<section id="impact">
+  <h2 style="text-align:center; margin-bottom:2rem;">What We Measure</h2>
+  <div class="grid">
+    <div class="card">👶 People helped</div>
+    <div class="card">📚 Education initiatives</div>
+    <div class="card">💧 Water & health projects</div>
+    <div class="card">🌱 Environmental actions</div>
+  </div>
+</section>
+
+<section id="map">
+  <h2 style="text-align:center; margin-bottom:2rem;">Global Impact Map</h2>
+  <div class="map">Interactive World Map (Phase 2)</div>
+</section>
+
+<section id="join">
+  <div class="card" style="max-width:640px; margin:auto;">
+    <h2 style="text-align:center;">Join the Network</h2>
+    <p style="text-align:center; margin:1rem 0;">Become part of a global movement for kindness.</p>
+    <form onsubmit="handleSubmit(event)">
+      <input type="text" id="name" placeholder="Full name" required />
+      <input type="email" id="email" placeholder="Email address" required />
+      <select id="role" required>
+        <option value="">Select role</option>
+        <option>Citizen of Kindness</option>
+        <option>Ambassador</option>
+        <option>Organization</option>
+      </select>
+      <input type="text" id="country" placeholder="Country" required />
+      <button type="submit">Join Now</button>
+    </form>
+    <div id="result" style="display:none;margin-top:1.5rem;padding:1rem;border-radius:0.8rem;background:#ecfdf5;color:#065f46;text-align:center;font-weight:600;"></div>
+    <p style="font-size:0.8rem;text-align:center;margin-top:0.5rem;color:#6b7280;">No account required. Ambassador number is generated instantly.</p>
+    <script>
+      async function handleSubmit(e) {
+        e.preventDefault();
+
+        const name = document.getElementById('name').value;
+        const email = document.getElementById('email').value;
+        const role = document.getElementById('role').value;
+        const country = document.getElementById('country').value;
+
+        const result = document.getElementById('result');
+        result.style.display = 'block';
+        result.innerHTML = 'Registering you as an ambassador…';
+
+        try {
+          const response = await fetch('PASTE_YOUR_GOOGLE_APPS_SCRIPT_URL_HERE', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              nombre: name,
+              ciudad: 'Por determinar',
+              pais: country,
+              profesion: role,
+              email: email
+            })
+          });
+
+          const data = await response.json();
+
+          result.innerHTML = `✅ Welcome <strong>${name}</strong><br>Your official ambassador number is:<br><span style="font-size:1.6rem;">${data.ambassadorNumber}</span>`;
+          e.target.reset();
+
+        } catch (error) {
+          result.innerHTML = '❌ Something went wrong. Please try again.';
+        }
+      }</strong><br>Your ${role} number is:<br><span style="font-size:1.4rem;">${ambassadorNumber}</span>`;
+        // READY FOR BACKEND CONNECTION:
+        // Send {name, role, country, ambassadorNumber} to database or WhatsApp API
+      }
+    </script></p>
+  </div>
+</section>
+
+<footer>
+  © 2026 <span>World Kindness Network</span> · From intention to impact.
+</footer>
+
+</body>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>World Kindness</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="logo">
+    <!-- ESPACIO PARA TU LOGO -->
+    <div class="logo-placeholder">LOGO</div>
+  </div>
+
+  <nav>
+    <ul class="menu">
+      <li><a href="#">Hogar</a></li>
+
+      <li class="dropdown">
+        <a href="#">Nuestras iniciativas humanitarias ▾</a>
+        <ul class="dropdown-menu">
+          <li><a href="#">Organice una clase de bondad</a></li>
+          <li><a href="#">Iniciar un club de bondad</a></li>
+          <li><a href="#">Agua dulce para África</a></li>
+          <li><a href="#">Programa hospitalario</a></li>
+          <li><a href="#">Arte y bondad</a></li>
+          <li><a href="#">Be Kind Sign</a></li>
+          <li><a href="#">Kindness Kookie</a></li>
+          <li><a href="#">Electrónica para la humanidad</a></li>
+          <li><a href="#">Carteles gratuitos</a></li>
+          <li><a href="#">Arte ecológico</a></li>
+          <li><a href="#">Programa dar y recibir</a></li>
+          <li><a href="#">Red social de bondad</a></li>
+          <li><a href="#">Proyectos Dr. Fantastic</a></li>
+          <li><a href="#">Recursos del embajador</a></li>
+          <li><a href="#">Monumento a la bondad global</a></li>
+          <li><a href="#">Promesas</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#">Sobre nosotros</a></li>
+    </ul>
+  </nav>
+</header>
+
+</body>
+</html>
+
+</html>
